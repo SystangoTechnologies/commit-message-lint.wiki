@@ -4,7 +4,7 @@
 Use the Github's app section or the app URL to install the app to your repository.
 
 ### App URL
-https://github.com/apps/commit-message-validator
+https://github.com/apps/commit-message-lint
 
 ## Setup
 You would need to add a configuration file named `.validationconfig` to the root of your repository. The contents of that file will be:
