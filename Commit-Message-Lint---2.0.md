@@ -1,5 +1,8 @@
 # Installation and Setup
 
+## Release 2.0 - Permissions Update
+If you were using version 1.0 of the app, you might be prompted to accept updated permissions required by the app. The new permission is required to support private repos without accessing the code.
+
 ## Installation
 Use the Github's app section or the app URL to install the app to your repository.
 
