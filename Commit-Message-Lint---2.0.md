@@ -29,8 +29,8 @@ The idea is to enforce developers to follow a specific format for their commit m
 Let's take below regex as examples for PR title and commit messages:
 
 ```
-PR_TITLE_REGEX=/((?:[a-z][a-z]+))(\d{3})(:)([a-z0-9])/i
-COMMIT_MESSAGE_REGEX=/(#)(#)((?:[a-z][a-z]+))(\d{3})(:)([a-z0-9])/i
+PR_TITLE_REGEX: /((?:[a-z][a-z]+))(\d{3})(:)([a-z0-9])/i
+COMMIT_MESSAGE_REGEX: /(#)(#)((?:[a-z][a-z]+))(\d{3})(:)([a-z0-9])/i
 ```
 For above regex, the corresponding valid messages would be:
 
