@@ -1,8 +1,5 @@
 # Installation and Setup
 
-## Release 2.0 - Permissions Update
-If you were using version 1.0 of the app, you might be prompted to accept updated permissions required by the app. The new permission is required to support private repos without accessing the code.
-
 ## Installation
 Use the Github's app section or the app URL to install the app to your repository.
 
@@ -15,7 +12,27 @@ You would need to add a configuration folder named `.github` at the root of your
 ```
 PR_TITLE_REGEX: <PR Title Regex>
 COMMIT_MESSAGE_REGEX: <Commit Message Regex>
+
 ```
+
+**Update**
+
+Following optional configuration parameters are added to support dynamic message in response:
+
+```
+PR_TITLE_REGEX: <PR Title Regex>
+COMMIT_MESSAGE_REGEX: <Commit Message Regex>
+OUTPUT_TITLE_FAIL: Message validation failed!!!
+OUTPUT_TITLE_SUCCESS: Message validation passed!!!
+VALID_COMMIT_MESSAGE: Commit messages are valid
+INVALID_COMMIT_MESSAGE: Commit messages are invalid
+SINGLE_OTHER_INVALID_MESSAGE: other message is invalid
+MULTIPLE_OTHER_INVALID_MESSAGE: other messages are invalid
+VALID_PULL_REQUEST_MESSAGE: Pull request title is valid
+INVALID_PULL_REQUEST_MESSAGE: Pull request title is invalid
+
+```
+
 ## Usage
 Go to the `checks` section on your PR to see the result of the check run performed by the app. It will show you the result as well as the commit messages which failed.
 
