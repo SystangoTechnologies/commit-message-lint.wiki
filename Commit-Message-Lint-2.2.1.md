@@ -1,7 +1,7 @@
 # Installation and Setup
 
-## Release 2.2.0 - Permissions Update
-We have added a feature for private repos under an organisation. This feature will read config file for private repos. This feature requires read access to code.
+## Release 2.2.1 - Permissions Update
+The app required read access to code. This permission is now removed as this is not required. This was required for private repos which is no longer needed.
 
 ## Installation
 Use the Github's app section or the app URL to install the app to your repository.
